@@ -4,9 +4,11 @@
 
 A fictional, frontend-only online banking application built as a SUT for browser automation.
 
-## Run locally
+## Live Demo
 
-Start a static HTTP server:
+https://slechtd.github.io/harbourfield-bank/
+
+## Run locally as a static HTTP server
 
 ```bash
 python3 -m http.server 8000
