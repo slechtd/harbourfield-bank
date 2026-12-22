@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Payees | Harbourfield Bank</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/pages/payees.js"></script>
+</head>
+<body hidden>
+  <header></header>
+  <main>
+    <h1>Payees</h1>
+    <p id="status" role="status"></p>
+    <div id="list"></div>
+    <h2>Add a payee</h2>
+    <form id="payee-form" class="card narrow" novalidate autocomplete="off">
+      <label for="name">Payee name</label>
+      <input id="name" aria-describedby="name-error">
+      <p id="name-error" class="error"></p>
+      <label for="iban">Payee IBAN</label>
+      <input id="iban" aria-describedby="iban-error">
+      <p id="iban-error" class="error"></p>
+      <button type="submit">Add payee</button>
+    </form>
+
+    <dialog id="remove-dialog" aria-labelledby="remove-heading" aria-describedby="remove-text">
+      <h2 id="remove-heading">Remove payee?</h2>
+      <p id="remove-text"></p>
+      <div class="actions">
+        <button id="remove-confirm" type="button">Remove payee</button>
+        <button id="remove-cancel" type="button" class="secondary" autofocus>Keep payee</button>
+      </div>
+    </dialog>
+  </main>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Dashboard | Harbourfield Bank</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/pages/dashboard.js"></script>
+</head>
+<body hidden>
+  <header></header>
+  <main>
+    <h1>Dashboard</h1>
+    <div class="summary card">
+      <p>Total balance <strong id="total" data-field="total"></strong></p>
+      <a class="button" href="transfer.html">Make a transfer</a>
+    </div>
+    <h2>Your accounts</h2>
+    <div id="accounts" class="grid"></div>
+    <h2>Recent transactions</h2>
+    <div id="recent"></div>
+  </main>
+</body>
+</html>

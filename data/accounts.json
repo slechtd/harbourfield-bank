@@ -1,0 +1,7 @@
+[
+  {"id": "acc-001", "userId": "u1", "name": "Everyday Current", "type": "Current", "iban": "XX00 HARB 0000 1000 2001", "balanceCents": 245075, "card": {"last4": "4821", "frozen": false}},
+  {"id": "acc-002", "userId": "u1", "name": "Rainy Day Savings", "type": "Savings", "iban": "XX00 HARB 0000 1000 2002", "balanceCents": 820000},
+  {"id": "acc-003", "userId": "u1", "name": "Holiday Fund", "type": "Savings", "iban": "XX00 HARB 0000 1000 2003", "balanceCents": 63520},
+  {"id": "acc-004", "userId": "u2", "name": "Everyday Current", "type": "Current", "iban": "XX00 HARB 0000 1000 2004", "balanceCents": 8540, "card": {"last4": "7364", "frozen": false}},
+  {"id": "acc-005", "userId": "u2", "name": "Bob's Savings", "type": "Savings", "iban": "XX00 HARB 0000 1000 2005", "balanceCents": 310000}
+]

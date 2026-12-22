@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transactions | Harbourfield Bank</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/pages/transactions.js"></script>
+</head>
+<body hidden>
+  <header></header>
+  <main>
+    <h1>Transactions</h1>
+    <form id="filters" class="filters" autocomplete="off" novalidate>
+      <div><label for="q">Search</label><input id="q" type="search"></div>
+      <div><label for="account">Account</label><select id="account"><option value="">All accounts</option></select></div>
+      <div><label for="type">Transaction type</label><select id="type"><option value="">All types</option></select></div>
+      <div><label for="from">From date</label><input id="from" type="date"></div>
+      <div><label for="to">To date</label><input id="to" type="date" aria-describedby="to-error"></div>
+      <div><label for="sort">Sort by</label><select id="sort">
+        <option value="newest">Date: newest first</option>
+        <option value="oldest">Date: oldest first</option>
+        <option value="highest">Amount: high to low</option>
+        <option value="lowest">Amount: low to high</option>
+      </select></div>
+      <button id="clear" type="button" class="secondary">Clear filters</button>
+    </form>
+    <p id="to-error" class="error" role="alert"></p>
+    <p id="count" role="status"></p>
+    <div id="results"></div>
+    <nav class="pagination" aria-label="Pagination">
+      <button id="previous" type="button" class="secondary">Previous page</button>
+      <span id="page-number"></span>
+      <button id="next" type="button" class="secondary">Next page</button>
+    </nav>
+  </main>
+</body>
+</html>

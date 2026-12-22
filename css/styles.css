@@ -1,0 +1,123 @@
+:root { --ink: #13212e; --muted: #52636f; --teal: #0f5c5a; --page: #f3f6f6; --line: #d5dfe0; --field: #7d9093; --error: #a4232b; color-scheme: light; }
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+body { margin: 0; min-height: 100vh; display: flex; flex-direction: column; font: 1rem/1.5 system-ui, sans-serif; color: var(--ink); background: var(--page); }
+header { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem 2rem; padding: 0.75rem max(1rem, calc((100% - 64rem) / 2)); background: #fff; border-bottom: 3px solid var(--teal); }
+header nav { display: flex; flex-wrap: wrap; gap: 1.25rem; margin-right: auto; }
+header nav a { color: var(--ink); text-decoration: none; }
+header nav a[aria-current] { color: var(--teal); font-weight: 600; border-bottom: 2px solid; }
+.menu-toggle { display: none; }
+main { width: 100%; max-width: 66rem; margin: 0 auto; padding: 1.5rem 1rem; flex: 1; }
+footer { padding: 1rem; text-align: center; color: var(--muted); font-size: 0.85rem; border-top: 1px solid var(--line); }
+.brand { font-size: 1.2rem; font-weight: 700; color: var(--teal); }
+
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 1rem; }
+.card { background: #fff; border: 1px solid var(--line); border-radius: 8px; padding: 1.25rem; }
+.card h2, .card h3, .card p { margin-top: 0; }
+.card a:not(.button) { color: var(--teal); }
+section.card { margin-bottom: 1rem; }
+.narrow { max-width: 32rem; }
+.iban, .note { color: var(--muted); font-size: 0.9rem; }
+.badge { display: inline-block; padding: 0.1rem 0.6rem; border-radius: 4px; background: #fdecc8; color: #6b4200; font-size: 0.85rem; font-weight: 600; }
+.balance { margin: 0; font-size: 2rem; font-weight: 600; text-align: right; font-variant-numeric: tabular-nums; }
+.summary { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; }
+.summary p { margin: 0; color: var(--muted); }
+.summary strong { display: block; color: var(--ink); font-size: 2rem; font-variant-numeric: tabular-nums; }
+dl { display: grid; grid-template-columns: max-content 1fr; gap: 0.5rem 2rem; }
+dt { color: var(--muted); }
+dd { margin: 0; font-weight: 600; overflow-wrap: anywhere; }
+
+.login { max-width: 24rem; padding-top: 3rem; }
+label { display: block; font-weight: 600; }
+input, select { font: inherit; color: var(--ink); background: #fff; border: 1px solid var(--field); border-radius: 4px; }
+input { width: 100%; padding: 0.6rem; }
+select { padding: 0.55rem; }
+form select { display: block; width: 100%; }
+input[aria-invalid="true"], select[aria-invalid="true"] { border-color: var(--error); }
+input[type="radio"], input[type="checkbox"] { width: auto; margin: 0; accent-color: var(--teal); }
+fieldset { border: 0; padding: 0; margin: 0 0 1.25rem; }
+legend { font-weight: 600; padding: 0; }
+.choice { display: flex; align-items: center; gap: 0.5rem; font-weight: 400; }
+.error { color: var(--error); margin: 0.25rem 0 1rem; }
+#from-balance { margin: 0.25rem 0 0; }
+
+button, .button { display: inline-block; font: inherit; font-weight: 600; padding: 0.55rem 1.1rem; border: 1px solid var(--teal); border-radius: 4px; background: var(--teal); color: #fff; cursor: pointer; text-decoration: none; }
+button.secondary { background: #fff; color: var(--teal); }
+button:disabled { opacity: 0.45; cursor: default; }
+form button[type="submit"] { width: 100%; }
+:focus-visible { outline: 3px solid #e0a100; outline-offset: 2px; }
+
+dialog { width: min(30rem, calc(100% - 2rem)); border: 0; border-radius: 8px; padding: 1.5rem; color: var(--ink); }
+dialog::backdrop { background: rgb(19 33 46 / 0.55); }
+dialog h2 { margin-top: 0; }
+.actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; }
+
+.filters { display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: 0.75rem 1rem; align-items: end; }
+.filters select, .filters input { display: block; width: 100%; height: 2.75rem; }
+.pagination { display: flex; justify-content: center; align-items: center; gap: 1rem; margin-top: 1rem; }
+
+.table-wrap { overflow-x: auto; background: #fff; border: 1px solid var(--line); border-radius: 8px; }
+table { width: 100%; border-collapse: collapse; }
+th, td { padding: 0.65rem 1rem; text-align: left; border-bottom: 1px solid var(--line); white-space: nowrap; }
+tbody tr:last-child td { border-bottom: 0; }
+td a { color: var(--ink); }
+td.actions a { color: var(--teal); }
+td.actions { display: flex; }
+.amount { text-align: right; font-variant-numeric: tabular-nums; }
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+@media (max-width: 40rem) {
+  header { gap: 0.5rem; }
+  header .brand { font-size: 1rem; }
+  header button { padding: 0.4rem 0.7rem; }
+  .pagination { gap: 0.5rem; }
+  .pagination button { padding: 0.5rem 0.7rem; white-space: nowrap; }
+  .menu-toggle { display: inline-block; margin-left: auto; }
+  header nav { display: none; order: 1; width: 100%; flex-direction: column; gap: 0.75rem; }
+  header nav.open { display: flex; }
+  header nav a { align-self: flex-start; }
+
+  /* Each transaction becomes a small block, so the amount stays on screen. */
+  .transactions thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .transactions, .transactions tbody { display: block; }
+  .transactions tr { display: grid; grid-template-columns: 1fr auto; grid-template-areas: "description amount" "date type" "account account"; gap: 0 0.75rem; padding: 0.75rem 1rem; border-bottom: 1px solid var(--line); }
+  .transactions tbody tr:last-child { border-bottom: 0; }
+  .transactions td { padding: 0; border: 0; white-space: normal; }
+  .transactions .description { grid-area: description; font-weight: 600; overflow-wrap: anywhere; }
+  .transactions .amount { grid-area: amount; font-weight: 600; }
+  .transactions .date { grid-area: date; color: var(--muted); font-size: 0.9rem; }
+  .transactions .type { grid-area: type; color: var(--muted); font-size: 0.9rem; text-align: right; }
+  .transactions .account { grid-area: account; color: var(--muted); font-size: 0.9rem; }
+}
+
+/* Brand colour and decoration */
+:root { --deep: #0d4a4c; --gold: #e8b04b; }
+header { background: var(--deep); border-bottom: 4px solid var(--gold); }
+header .brand { display: flex; align-items: center; gap: 0.6rem; color: #fff; }
+header nav a, header nav a[aria-current] { color: #fff; }
+header nav a[aria-current] { border-bottom-color: var(--gold); }
+header button.secondary { background: transparent; color: #fff; border-color: rgb(255 255 255 / 0.55); }
+h1, h2 { color: var(--deep); }
+.account-card { border-top: 4px solid var(--teal); }
+.account-card.savings { border-top-color: var(--gold); }
+.summary { border: 0; padding: 1.75rem 1.5rem; background: url("../waves.svg") bottom / 100% 100% no-repeat, linear-gradient(120deg, var(--deep), var(--teal)); }
+.summary p, .summary strong { color: #fff; }
+.summary .button { background: #fff; border-color: #fff; color: var(--deep); }
+
+/* Login page */
+.login-page { color: #fff; background: url("../waves.svg") bottom / 100% 45% no-repeat fixed, linear-gradient(160deg, #08343a, var(--teal)) fixed; }
+.login-page .login { display: flex; flex-direction: column; justify-content: center; padding-top: 2rem; }
+.login-brand { text-align: center; margin-bottom: 1.5rem; }
+.login-brand p { margin: 0.75rem 0 0; font-size: 1.9rem; font-weight: 700; }
+.login .card { color: var(--ink); border: 0; border-top: 4px solid var(--gold); padding: 1.75rem; box-shadow: 0 12px 32px rgb(0 0 0 / 0.25); }
+.login h1 { margin: 0 0 1rem; font-size: 1.4rem; }
+.login-page .note, .login-page #status { text-align: center; color: #fff; }
+.login-page footer { display: flex; justify-content: flex-end; border: 0; padding: 0.5rem 0.75rem; }
+button.reset { padding: 0.2rem 0.4rem; font-size: 0.8rem; font-weight: 400; background: none; border: 0; color: rgb(255 255 255 / 0.8); text-decoration: underline; }
+
+@media (max-width: 40rem) {
+  header .brand { gap: 0.35rem; font-size: 0.9rem; }
+  header .brand img { width: 26px; height: 26px; }
+}
+input[type="file"] { padding: 0.45rem; background: #fff; }
+#document-help { margin: 0.25rem 0 0; }

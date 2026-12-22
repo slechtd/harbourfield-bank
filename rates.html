@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Exchange rates | Harbourfield Bank</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/pages/rates.js"></script>
+</head>
+<body hidden>
+  <header></header>
+  <main>
+    <h1>Exchange rates</h1>
+    <p class="note">Indicative rates for demonstration only.</p>
+    <p id="loading" role="status"></p>
+    <div id="load-error" class="card narrow" hidden>
+      <p class="error" role="alert">Exchange rates could not be loaded.</p>
+      <button id="retry" type="button">Try again</button>
+    </div>
+    <div id="rates"></div>
+  </main>
+</body>
+</html>

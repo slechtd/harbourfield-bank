@@ -1,0 +1,11 @@
+{
+  "date": "2026-12-01",
+  "rates": [
+    {"code": "USD", "name": "US dollar", "rate": 1.0850},
+    {"code": "GBP", "name": "British pound", "rate": 0.8550},
+    {"code": "CHF", "name": "Swiss franc", "rate": 0.9400},
+    {"code": "SEK", "name": "Swedish krona", "rate": 11.2000},
+    {"code": "PLN", "name": "Polish zloty", "rate": 4.3000},
+    {"code": "CZK", "name": "Czech koruna", "rate": 24.5000}
+  ]
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profile | Harbourfield Bank</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/pages/profile.js"></script>
+</head>
+<body hidden>
+  <header></header>
+  <main>
+    <h1>Profile</h1>
+    <dl class="card narrow">
+      <dt>Full name</dt>
+      <dd data-field="fullName"></dd>
+      <dt>Username</dt>
+      <dd data-field="username"></dd>
+    </dl>
+    <h2>Contact details</h2>
+    <form id="profile-form" class="card narrow" novalidate autocomplete="off">
+      <label for="email">Email</label>
+      <input id="email" aria-describedby="email-error" type="email">
+      <p id="email-error" class="error"></p>
+      <label for="phone">Phone number</label>
+      <input id="phone" aria-describedby="phone-error" type="tel">
+      <p id="phone-error" class="error"></p>
+      <label for="address">Address</label>
+      <input id="address" aria-describedby="address-error">
+      <p id="address-error" class="error"></p>
+      <button type="submit">Save changes</button>
+      <p id="status" role="status"></p>
+    </form>
+    <h2>Proof of address</h2>
+    <form id="upload-form" class="card narrow" novalidate>
+      <p data-field="document"></p>
+      <label for="document-file">Document file</label>
+      <input id="document-file" type="file" accept=".pdf,.jpg,.jpeg,.png" aria-describedby="document-help document-file-error">
+      <p id="document-help" class="note">PDF, JPG or PNG, up to 2 MB. Only the file name is saved. Do not use real documents.</p>
+      <p id="document-file-error" class="error"></p>
+      <button type="submit">Upload document</button>
+      <p id="upload-status" role="status"></p>
+    </form>
+  </main>
+</body>
+</html>

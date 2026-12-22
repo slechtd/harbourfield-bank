@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Transfer | Harbourfield Bank</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/pages/transfer.js"></script>
+</head>
+<body hidden>
+  <header></header>
+  <main>
+    <h1>Transfer money</h1>
+    <form id="transfer-form" class="card narrow" novalidate autocomplete="off">
+      <fieldset>
+        <legend>Transfer type</legend>
+        <label class="choice"><input type="radio" name="mode" value="own" checked> Between my accounts</label>
+        <label class="choice"><input type="radio" name="mode" value="person"> To another person</label>
+      </fieldset>
+
+      <label for="from">From account</label>
+      <select id="from" aria-describedby="from-balance from-error"></select>
+      <p id="from-balance" class="note"></p>
+      <p id="from-error" class="error"></p>
+
+      <div id="own-fields">
+        <label for="to">To account</label>
+        <select id="to" aria-describedby="to-error"></select>
+        <p id="to-error" class="error"></p>
+      </div>
+      <div id="person-fields" hidden>
+        <p id="limit" class="note"></p>
+        <label for="payee">Saved payee</label>
+        <select id="payee"></select>
+        <p class="error"></p>
+      <label for="recipient">Recipient name</label>
+      <input id="recipient" aria-describedby="recipient-error">
+      <p id="recipient-error" class="error"></p>
+      <label for="iban">Recipient IBAN</label>
+      <input id="iban" aria-describedby="iban-error">
+      <p id="iban-error" class="error"></p>
+      </div>
+      <label for="amount">Amount (EUR)</label>
+      <input id="amount" aria-describedby="amount-error" inputmode="decimal">
+      <p id="amount-error" class="error"></p>
+      <label for="description">Description</label>
+      <input id="description" aria-describedby="description-error">
+      <p id="description-error" class="error"></p>
+      <button type="submit">Review transfer</button>
+    </form>
+
+    <dialog id="review" aria-labelledby="review-heading">
+      <h2 id="review-heading">Review your transfer</h2>
+      <dl id="review-list"></dl>
+      <div class="actions">
+        <button id="confirm" type="button">Confirm transfer</button>
+        <button id="back" type="button" class="secondary" autofocus>Back</button>
+      </div>
+    </dialog>
+
+    <section id="confirmation" class="card narrow" aria-labelledby="confirmation-heading" hidden>
+      <h2 id="confirmation-heading" tabindex="-1">Transfer complete</h2>
+      <dl id="summary"></dl>
+      <button id="again" type="button">Make another transfer</button>
+      <p><a id="view" href="transactions.html">View this transaction</a></p>
+      <p><a id="receipt" href="transactions.html" target="_blank">View receipt (opens in a new tab)</a></p>
+    </section>
+  </main>
+</body>
+</html>

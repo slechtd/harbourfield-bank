@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Open an account | Harbourfield Bank</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/pages/open-account.js"></script>
+</head>
+<body hidden>
+  <header></header>
+  <main>
+    <h1>Open an account</h1>
+    <form id="open-account-form" class="card narrow" novalidate autocomplete="off">
+      <label for="account-type">Account type</label>
+      <select id="account-type" aria-describedby="account-type-error">
+        <option value="">Choose an account type</option>
+        <option value="Current">Current Account</option>
+        <option value="Savings">Savings Account</option>
+      </select>
+      <p id="account-type-error" class="error"></p>
+      <label for="account-name">Account name</label>
+      <input id="account-name" aria-describedby="account-name-error">
+      <p id="account-name-error" class="error"></p>
+      <button type="submit">Open account</button>
+    </form>
+
+    <section id="confirmation" class="card narrow" aria-labelledby="confirmation-heading" hidden>
+      <h2 id="confirmation-heading" tabindex="-1">Account opened</h2>
+      <dl id="summary"></dl>
+      <p><a id="view" class="button" href="accounts.html">View account</a></p>
+      <p><a href="accounts.html">Back to accounts</a></p>
+    </section>
+  </main>
+</body>
+</html>

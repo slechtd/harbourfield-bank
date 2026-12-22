@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in | Harbourfield Bank</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/pages/login.js"></script>
+</head>
+<body class="login-page">
+  <main class="login">
+    <div class="login-brand">
+      <img src="logo.svg" alt="" width="112" height="112">
+      <p>Harbourfield Bank</p>
+    </div>
+    <form id="login-form" class="card" novalidate>
+      <h1>Log in</h1>
+      <p id="form-error" class="error" role="alert" hidden></p>
+      <label for="username">Username</label>
+      <input id="username" aria-describedby="username-error" name="username" autocomplete="off">
+      <p id="username-error" class="error"></p>
+      <label for="password">Password</label>
+      <input id="password" aria-describedby="password-error" name="password" type="password" autocomplete="off">
+      <p id="password-error" class="error"></p>
+      <button type="submit">Log in</button>
+    </form>
+    <p class="note">This is a fictional bank for testing purposes.</p>
+    <p id="status" role="status"></p>
+  </main>
+  <footer>
+    <button id="reset" type="button" class="reset">Reset demo data</button>
+  </footer>
+</body>
+</html>
