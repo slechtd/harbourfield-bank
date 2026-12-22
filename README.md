@@ -2,7 +2,9 @@
 
 # Harbourfield Bank
 
-A fictional, frontend-only online banking application built as a SUT for browser automation.
+A fictional, frontend-only online banking application built primarily as a **System Under Test (SUT)** for the [Playwright Automation Framework](https://github.com/slechtd/playwright-automation).
+
+The application provides a controlled environment for developing and demonstrating browser-based test automation, including authentication, account management, transactions and other typical banking workflows.
 
 ## Live Demo
 
