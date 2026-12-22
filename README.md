@@ -107,5 +107,3 @@ The IDs provide a reference for mapping application functionality to automated t
 The application uses JSON files in `data/` as seed data. On first visit, they are copied into browser localStorage, where application changes are stored.
 
 Use **Reset demo data** on the login page to restore the original state. A new browser context starts with an independent copy of the seed data.
-
-After changing seed data, increment `DATA_VERSION` in `js/store.js`.
